@@ -1,0 +1,70 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 2rem 1rem;
+  background: #f6f8fa;
+  color: #1f2328;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.5;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin: 0 0 1.25rem;
+  font-size: 1.8rem;
+}
+
+#repositories {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.repository {
+  padding: 1rem 1.25rem;
+  border: 1px solid #d1d9e0;
+  background: #fff;
+}
+
+.repository + .repository {
+  border-top: 0;
+}
+
+.repository:first-child {
+  border-radius: 0.5rem 0.5rem 0 0;
+}
+
+.repository:last-child {
+  border-radius: 0 0 0.5rem 0.5rem;
+}
+
+.repository a {
+  color: #0969da;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.repository a:hover {
+  text-decoration: underline;
+}
+
+.repository p {
+  margin: 0.4rem 0;
+}
+
+.repository-meta {
+  color: #59636e;
+  font-size: 0.9rem;
+}
+
+#status {
+  color: #59636e;
+}
