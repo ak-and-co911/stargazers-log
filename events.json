@@ -1,0 +1,23 @@
+[
+  {
+    "name": "microsoft/TypeScript",
+    "description": "TypeScript is a strongly typed programming language that builds on JavaScript.",
+    "url": "https://github.com/microsoft/TypeScript",
+    "language": "TypeScript",
+    "stars": 100000
+  },
+  {
+    "name": "vercel/next.js",
+    "description": "The React framework for the web.",
+    "url": "https://github.com/vercel/next.js",
+    "language": "JavaScript",
+    "stars": 130000
+  },
+  {
+    "name": "astral-sh/ruff",
+    "description": "An extremely fast Python linter and code formatter.",
+    "url": "https://github.com/astral-sh/ruff",
+    "language": "Python",
+    "stars": 40000
+  }
+]
